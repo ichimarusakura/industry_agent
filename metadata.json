@@ -1,0 +1,7 @@
+{
+  "name": "招商产业驾驶舱",
+  "description": "一个面向政府和企业的招商引资产业分析驾驶舱，集成了地图交互、产业分析、知识库及AI助手功能。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
